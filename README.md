@@ -4,7 +4,7 @@
 # 結果画像
 
 ![5つ目の結果](result.png)
-- 工夫した点：xxx
+- 工夫した点：テクスチャと単色が市松模様のように交互に現れるようにした
 
 ## 使用テクスチャ
 https://polyhaven.com/a/cliff_side
