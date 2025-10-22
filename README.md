@@ -6,6 +6,9 @@
 ![5つ目の結果](result.png)
 - 工夫した点：xxx
 
+## 使用テクスチャ
+https://polyhaven.com/a/cliff_side
+
 # 進め方
 
 - 本リポジトリ (tpu-game-2025/PGWS4_5)をforkしてください
