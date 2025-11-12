@@ -64,6 +64,18 @@ Material:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_0c7a0faaaddd43ef9c2cb5a796b7b288_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 596417272abb68c4790d50b0f1db731d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_5e15306dcbfa494384b4fe53b9325578_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 85070a034c4ce4b41a3c1a55edd84df0, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_a44a2876671a4cab9e4d95c2fe90967e_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: b4f40fd09d22b9647a0dcd488e154d4c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _SpecGlossMap:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
